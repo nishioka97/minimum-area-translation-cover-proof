@@ -1,0 +1,187 @@
+⚠ [6653/6714] Replayed TranslationCover.Basic
+warning: ././././TranslationCover/Basic.lean:188:6: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: ././././TranslationCover/Basic.lean:188:6: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [6655/6714] Replayed TranslationCover.AlignedPlacements
+warning: ././././TranslationCover/AlignedPlacements.lean:76:2: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [6656/6714] Replayed TranslationCover.Certificate
+warning: ././././TranslationCover/Certificate.lean:150:50: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [6657/6714] Replayed TranslationCover.ArcAnalytic
+warning: ././././TranslationCover/ArcAnalytic.lean:57:86: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ././././TranslationCover/ArcAnalytic.lean:160:0: 'TranslationCover.ArcAnalytic.circleCorrection_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TranslationCover/ArcAnalytic.lean:161:0: 'TranslationCover.ArcAnalytic.rational_arc_bound_of_integrated_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [6659/6714] Replayed TranslationCover.Sliding
+info: ././././TranslationCover/Sliding.lean:337:0: 'TranslationCover.Sliding.sliding_area_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TranslationCover/Sliding.lean:338:0: 'TranslationCover.Sliding.sliding_area_identity_intrinsic' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [6661/6714] Replayed TranslationCover.ArcIntegral
+warning: ././././TranslationCover/ArcIntegral.lean:27:21: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././TranslationCover/ArcIntegral.lean:27:50: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././TranslationCover/ArcIntegral.lean:75:61: unused variable `hq`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ././././TranslationCover/ArcIntegral.lean:253:75: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [6662/6714] Replayed TranslationCover.ArcBoundary
+warning: ././././TranslationCover/ArcBoundary.lean:94:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././TranslationCover/ArcBoundary.lean:94:37: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././TranslationCover/ArcBoundary.lean:95:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././TranslationCover/ArcBoundary.lean:95:37: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././TranslationCover/ArcBoundary.lean:96:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././TranslationCover/ArcBoundary.lean:96:37: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././TranslationCover/ArcBoundary.lean:97:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././TranslationCover/ArcBoundary.lean:97:37: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [6664/6714] Replayed TranslationCover.SymmetricDensity
+warning: ././././TranslationCover/SymmetricDensity.lean:104:89: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././TranslationCover/SymmetricDensity.lean:105:24: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././TranslationCover/SymmetricDensity.lean:111:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././TranslationCover/SymmetricDensity.lean:295:12: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [6665/6714] Replayed TranslationCover.Profile
+warning: ././././TranslationCover/Profile.lean:89:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././TranslationCover/Profile.lean:93:20: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././TranslationCover/Profile.lean:130:8: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././TranslationCover/Profile.lean:213:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././TranslationCover/Profile.lean:386:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././TranslationCover/Profile.lean:494:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [6668/6714] Replayed TranslationCover.Combination
+warning: ././././TranslationCover/Combination.lean:64:6: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././TranslationCover/Combination.lean:73:6: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././TranslationCover/Combination.lean:126:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ././././TranslationCover/Combination.lean:152:0: 'TranslationCover.Combination.scalar_positive_of_estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6669/6714] Replayed TranslationCover.DiskIntegral
+info: ././././TranslationCover/DiskIntegral.lean:248:0: 'TranslationCover.DiskIntegral.diskMinorant_le_diskIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [6670/6714] Replayed TranslationCover.EndDisk
+warning: ././././TranslationCover/EndDisk.lean:36:6: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ././././TranslationCover/EndDisk.lean:180:0: 'TranslationCover.EndDisk.diskIntegral_le_endCorrection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TranslationCover/EndDisk.lean:181:0: 'TranslationCover.EndDisk.diskIntegral_le_endMaximumCorrection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [6683/6714] Replayed TranslationCover.LossShape
+warning: ././././TranslationCover/LossShape.lean:24:89: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././TranslationCover/LossShape.lean:25:24: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././TranslationCover/LossShape.lean:27:88: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././TranslationCover/LossShape.lean:104:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [6684/6714] Replayed TranslationCover.ChordLossCalculus
+warning: ././././TranslationCover/ChordLossCalculus.lean:133:54: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././TranslationCover/ChordLossCalculus.lean:133:76: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [6685/6714] Replayed TranslationCover.LossComparisons
+warning: ././././TranslationCover/LossComparisons.lean:19:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././TranslationCover/LossComparisons.lean:45:6: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: ././././TranslationCover/LossComparisons.lean:162:67: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././TranslationCover/LossComparisons.lean:163:64: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././TranslationCover/LossComparisons.lean:163:4: '(try simp only [plateauIntegral, Function.comp_def, id_eq])' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: ././././TranslationCover/LossComparisons.lean:187:106: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././TranslationCover/LossComparisons.lean:188:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [6688/6714] Replayed TranslationCover.RoofProfiles
+warning: ././././TranslationCover/RoofProfiles.lean:34:6: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ././././TranslationCover/RoofProfiles.lean:34:6: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: ././././TranslationCover/RoofProfiles.lean:49:6: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ././././TranslationCover/RoofProfiles.lean:49:6: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [6689/6714] Replayed TranslationCover.MixedRoofs
+warning: ././././TranslationCover/MixedRoofs.lean:45:8: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././TranslationCover/MixedRoofs.lean:64:8: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././TranslationCover/MixedRoofs.lean:137:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [6691/6714] Replayed TranslationCover.CentralNormalization
+warning: ././././TranslationCover/CentralNormalization.lean:38:6: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ././././TranslationCover/CentralNormalization.lean:38:6: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: ././././TranslationCover/CentralNormalization.lean:83:6: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ././././TranslationCover/CentralNormalization.lean:83:6: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [6693/6714] Replayed TranslationCover.CentralSectionEstimates
+warning: ././././TranslationCover/CentralSectionEstimates.lean:18:5: unused variable `hmax`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6697/6714] Built TranslationCover.MainStatement
+✔ [6698/6714] Built TranslationCover.StrictFromEstimates
+✔ [6699/6714] Built TranslationCover.CandidateShape
+⚠ [6700/6714] Built TranslationCover.GeneralNormalization
+warning: ././././TranslationCover/GeneralNormalization.lean:43:2: 'congr 1' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+✔ [6701/6714] Built TranslationCover.SlidingMiddle
+✔ [6702/6714] Built TranslationCover.CandidateArea
+⚠ [6703/6714] Built TranslationCover.LargeWidthGeometry
+warning: ././././TranslationCover/LargeWidthGeometry.lean:46:21: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ././././TranslationCover/LargeWidthGeometry.lean:49:17: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././TranslationCover/LargeWidthGeometry.lean:53:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././TranslationCover/LargeWidthGeometry.lean:53:50: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././TranslationCover/LargeWidthGeometry.lean:53:72: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././TranslationCover/LargeWidthGeometry.lean:63:15: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././TranslationCover/LargeWidthGeometry.lean:46:21: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: ././././TranslationCover/LargeWidthGeometry.lean:169:34: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [6704/6714] Built TranslationCover.CandidateHull
+⚠ [6705/6714] Built TranslationCover.ArcGeometricEstimate
+warning: ././././TranslationCover/ArcGeometricEstimate.lean:90:30: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [6706/6714] Built TranslationCover.CandidateUniqueness
+✔ [6707/6714] Built TranslationCover.StrictGeometric
+✔ [6708/6714] Built TranslationCover.CandidateInclusion
+✔ [6709/6714] Built TranslationCover.ReuleauxWidth
+⚠ [6710/6714] Built TranslationCover.TripleEmbedding
+warning: ././././TranslationCover/TripleEmbedding.lean:104:37: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ././././TranslationCover/TripleEmbedding.lean:109:33: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././TranslationCover/TripleEmbedding.lean:104:37: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+✔ [6711/6714] Built TranslationCover.CandidateFeasibility
+✔ [6712/6714] Built TranslationCover.MainProof
+✔ [6713/6714] Built TranslationCover
+Build completed successfully.

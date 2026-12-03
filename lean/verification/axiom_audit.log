@@ -1,0 +1,33 @@
+AXIOM AUDIT PASSED: 784 project theorems; only propext, Classical.choice, Quot.sound allowed.
+'TranslationCover.unitStrip_cover_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TranslationCover.oriented_unitStrip_cover_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TranslationCover.equality_contained_in_unitSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TranslationCover.WidthOne.cornerArcHull_subset_of_unitSquare_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TranslationCover.cover_iff_coversAtMostThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TranslationCover.Certificate.first_chord_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TranslationCover.Certificate.second_chord_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TranslationCover.DiskIntegral.scalar_positive_of_geometric_estimates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TranslationCover.Sliding.sliding_area_identity_intrinsic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TranslationCover.EndDisk.diskIntegral_le_endMaximumCorrection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TranslationCover.sliding_cover_integral_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TranslationCover.Profile.uniform_central_from_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TranslationCover.ArcAnalytic.rational_arc_bound_of_integrated_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TranslationCover.strict_small_width_of_central_and_arc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TranslationCover.truncatedSquare_isConvexTranslationCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TranslationCover.truncatedSquare_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TranslationCover.CentralAnalysis.sliding_uniform_central' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TranslationCover.CentralAnalysis.sliding_mixed_central' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TranslationCover.Alignment.geometric_arc_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TranslationCover.strict_of_minimumWidth_gt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TranslationCover.area_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TranslationCover.area_eq_iff_congruent_truncatedSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TranslationCover.minimumAreaTranslationCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+TranslationCover.minimumAreaTranslationCover : TranslationCover.MinimumAreaTranslationCoverClaim

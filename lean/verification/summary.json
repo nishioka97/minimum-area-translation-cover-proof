@@ -1,0 +1,150 @@
+{
+  "status": "complete_main_theorem_proved",
+  "verified_at_utc": "2026-12-03T14:56:25.697478+00:00",
+  "project_version": "1.0.0",
+  "lean_version": "4.19.0",
+  "mathlib_version": "v4.19.0",
+  "mathlib_commit": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "module_count": 60,
+  "module_line_count": 10025,
+  "module_line_count_includes_comments_and_blank_lines": true,
+  "all_lean_line_count_including_aggregator_and_audit": 10142,
+  "audited_theorem_declarations_including_generated": 784,
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "main_theorem": "TranslationCover.minimumAreaTranslationCover",
+  "main_theorem_type": "TranslationCover.MinimumAreaTranslationCoverClaim",
+  "verified_claims": [
+    "explicit candidate is a compact convex translation cover",
+    "actual Euclidean Lebesgue area of candidate is pi/6 + 2*sqrt(3) - 3",
+    "area lower bound for every compact convex translation cover",
+    "equality if and only if congruent to the explicit candidate"
+  ],
+  "target_sets": "arbitrary subsets of the Euclidean plane with all pairwise distances at most one; placement by translation only",
+  "cover_class": "compact convex subsets of the Euclidean plane",
+  "main_theorem_extra_geometric_or_analytic_assumptions": [],
+  "checks": [
+    {
+      "command": "lake build",
+      "result": "passed"
+    },
+    {
+      "command": "lake env lean Audit.lean",
+      "result": "passed"
+    },
+    {
+      "command": "source scan for sorry, admit, native_decide, sorryAx, axiom and opaque declarations",
+      "result": "passed"
+    }
+  ],
+  "source_manuscripts": [
+    {
+      "filename": "translation_cover_revised.tex",
+      "sha256": "870a4b13c4b0e101637b44e6d1fab5da4f30237ce66d4f05d84b10398e2efaaa"
+    },
+    {
+      "filename": "20261123_cover_github.pdf",
+      "sha256": "27ff5ed0f136fd3e2efcabcc2b7633ed3464bba86bcc652f7f41df6f39432b67"
+    },
+    {
+      "filename": "20261130_cover.pdf",
+      "sha256": "1a6502143fad4efa305adabd540ba706e14c40efbfb0398ca298cb122b1a042d"
+    },
+    {
+      "filename": "20261203_cover(1).pdf",
+      "sha256": "ca91426651d6dcb6910543e15775ba5c4fcabaec3448a12600371e69a2389839"
+    }
+  ],
+  "lean_source_sha256": {
+    "TranslationCover.lean": "5c5c70aa230f2b1448bc2a99496a4d93b170eac670ea4cc6aaf6d5bebe65da0c",
+    "Audit.lean": "1a49b71b88be1976bd9f037e818296648a1e0c8c4e35b0f0233119f4cd32c77a",
+    "TranslationCover/AlignedParameters.lean": "30b822272e6e337ffae7797f39e4e01d66a56151cd2a012021ce5aeeb48a000f",
+    "TranslationCover/AlignedPlacements.lean": "235ed36c26b36734a6e0e75918409220db90f3a6e41327469820069bf8957241",
+    "TranslationCover/ArcAggregation.lean": "0f18a5a577a4b3df9ac6774436821d06c8aeeb2057ac01d635bbf3836c27b464",
+    "TranslationCover/ArcAnalytic.lean": "8733af4f4be430662e0791779a6ade33739ab4159afad8c20621327999f06d30",
+    "TranslationCover/ArcAnchor.lean": "dc79387d963046bb4f1f4059ab94d0a254bb9069b6b1a6de030f17825f816f26",
+    "TranslationCover/ArcBoundary.lean": "24737d2c4efda91d244b790908b0c51ddcfb24d24a58c422521c385d2afb1626",
+    "TranslationCover/ArcGeometricEstimate.lean": "b9e42cfac03e69ab271ac7fa27ec796e32b02541e6cbcc23550fe33adcb7ecc5",
+    "TranslationCover/ArcIntegral.lean": "09b9859b631abe2ea59592afb62791cb128f9dbb0d46359dc09273ec6122150a",
+    "TranslationCover/Basic.lean": "bd7e763592f9b1fbd3098679faf2b9e5fe960ad6ac2948fa459f33bbf3cfb0d4",
+    "TranslationCover/CandidateArea.lean": "52bda94bb184d7286c015c324966813fd992497ca45aa604dd2cf7cfc34492fe",
+    "TranslationCover/CandidateFeasibility.lean": "2af3a85c3c5acdca7cdcf5394413f6b765140fccb3fac34b6d5d5e0a342ce123",
+    "TranslationCover/CandidateHull.lean": "7806402bd6ebf0deaca057f81af3bd52b455d4353b0ad19475f49ea14290c64a",
+    "TranslationCover/CandidateInclusion.lean": "a6a8d2e724e3fb206db2783467ed399da8871680ded3249af8b0064b57d469b7",
+    "TranslationCover/CandidateShape.lean": "064b99ef80acbd2f4c876c3a18276cba277cd998fb6073a9532cdcb340c30c12",
+    "TranslationCover/CandidateUniqueness.lean": "917bd6078cbfeefa771867d706717eb77eed0f02d06d91b4a855c8131f1dc41d",
+    "TranslationCover/CentralCertificate.lean": "89ae1728c17c25eaa7d82000eef682e2a69f014b47659bcdf8b19867922f3726",
+    "TranslationCover/CentralDensitySubstitution.lean": "5c51091c76fc64a1075352ce537ddfba493f49eb85f62610872c7a53bd706211",
+    "TranslationCover/CentralNormalization.lean": "b218253e9ae88ba2079ebcd4670671a480b29d76c696eb2d8f3388b3a9a92cac",
+    "TranslationCover/CentralSectionEstimates.lean": "4295e6daa6f6f117e54c50e73a860f5af3f3bd8a9813331fb134296ea14d4eed",
+    "TranslationCover/CentralSliding.lean": "770c53140ea35430ffa85daf4681a3b6c8cc6d1a8addabbd0814a19693289de2",
+    "TranslationCover/CentralSurplus.lean": "03d33f96d8b39fac924203d1444a3b31a376ac6044739eb356d3df3040b99e84",
+    "TranslationCover/Certificate.lean": "e0165798c2eb5f382748dd9d77dd0513e6ea8e714e723ecd2f737bc47fc2f330",
+    "TranslationCover/ChordLossCalculus.lean": "9aa57a52e97b6404169c997712782b60f5ccd3e5a7ddaf8f8726746cf08581e0",
+    "TranslationCover/Combination.lean": "bb25682ef56625dfb92a9ff44f6e92dabcc7d0a7f6d22d6ae1f266b086a99c6d",
+    "TranslationCover/DiskIntegral.lean": "56b83931444901d2b6c1faef3f803fcdde024ca016ef8523dd918b75a063d0c9",
+    "TranslationCover/EndDisk.lean": "404e84fb48137f90bb909d7b1b369b1923fc66378873b4a4c73591ebd762905e",
+    "TranslationCover/FivePointTarget.lean": "188ceeae17034a213ad52292565b8d7db8f6e192b91911783eb9e98fb02582de",
+    "TranslationCover/GeneralNormalization.lean": "174168f3186f46277e0abeec2f4c156bbfba2b051f86f9269865233593b36856",
+    "TranslationCover/Helly.lean": "787a70a06dc79f65e105e84b10dbc732430076d6b2d42637e3d9263919db743c",
+    "TranslationCover/LargeWidth.lean": "3e73b67a18e8f5730e14d4c622d84d68c2adc6a2fe5c1085e22548406a566b0b",
+    "TranslationCover/LargeWidthGeometry.lean": "14bead3338618e08d6a65a940b5db8b8faf95d4b20c5b98cf8445a91252ff162",
+    "TranslationCover/LossComparisons.lean": "671d99941792c97c784987ab9691d40cb2967f017559f27db9b44c79136fe99f",
+    "TranslationCover/LossShape.lean": "b0647aa975aa85c6747d618f1175e08ad3e5db152e4078088c972b84d1e1b900",
+    "TranslationCover/MainProof.lean": "a895031738d9b8d0673e76caf17ed8853349cf1e0723d8578801ba16b5c99d1a",
+    "TranslationCover/MainStatement.lean": "ecd3e496e2e6dc5d160a101c8044d0a00119fb2d721e1faeb8bacda52ee5498e",
+    "TranslationCover/MinimumWidth.lean": "3b4195a8ef36f48cb5b046dd8edb81daa341aa2302e3afc5322a5c5d7cc2453c",
+    "TranslationCover/MixedComparisons.lean": "8264b7a35b8be873fef30e3c1f42224d639b010b3ec42429f8f7aa3e21293213",
+    "TranslationCover/MixedProfile.lean": "a91f798e0835db8de3a492c55571c982c61ef94bbde83147259e14907cae9c96",
+    "TranslationCover/MixedRoofs.lean": "31844040fbca64b66858ddbb6513c0ebccc4d9d2b7a00dc2243df40c41b5766f",
+    "TranslationCover/NormalizedWidthOne.lean": "27cc442c6dd2f3735d5804a28f25b3a96784ed570bd78b6019207b05f912dfcd",
+    "TranslationCover/OrientedWidthOne.lean": "7ebaac6206af8c78db95a88ef81e10cbdf2a1a48156c806813cbf50cb36738fd",
+    "TranslationCover/Profile.lean": "e850bb2b9a9f4d58e406fafc889838c3e723fc7f94b5cb4075298fdadf266413",
+    "TranslationCover/ReuleauxWidth.lean": "207466e61baeeb8b3669caa4d96ceff23249c29ab0dd95017176e42106ceb3f9",
+    "TranslationCover/RoofProfiles.lean": "0d4e44568bad888bc4bff8dea9f9f8c6447f2fe039ab341931910c64a138d667",
+    "TranslationCover/SectionArea.lean": "409846304b3b4f87be9ae45086c684c453ad0fbc4f5e64c8c02c7b3f26ced4e8",
+    "TranslationCover/SectionRepresentation.lean": "d6b9169f2be980ec17606fcb7455d1b021b97440502934337a3dd1d218c6d93d",
+    "TranslationCover/Sections.lean": "0630d426237de736927ba804923052e0afb6c1ae0b06a691aa469719313994fc",
+    "TranslationCover/Sliding.lean": "06556a635ef7aa10ec3b53b14b48cef590d68969f9262059374ead680f4191a0",
+    "TranslationCover/SlidingMiddle.lean": "8703669ad6b70f4928f81afad945d127f159ef6b4d58169d7fb0aca72323bf21",
+    "TranslationCover/SlidingPairs.lean": "a4456dc01799e6d94a0f7802d577a8ea32f420ebe507b9569b56f0c6da995a9a",
+    "TranslationCover/SlidingPlateau.lean": "045397260d0339fa7e6bd992306f9ac4597668e64c231ec63a5ce90c1cc5f71d",
+    "TranslationCover/StrictFromEstimates.lean": "0fbb1b533e4b6c8a609443942c03e34b471cd3fa6a24ce606e7eb3421d9dca97",
+    "TranslationCover/StrictGeometric.lean": "0e2c951417df8c5f6f849a6c665370b6ce2dbcb89801419abe2519b004960e31",
+    "TranslationCover/StripNormalization.lean": "5a996c07590c466d07db1580f3c51cd71160824f200cc066a4f4ba66e30bc939",
+    "TranslationCover/SymmetricDensity.lean": "629653b32522baeb391c3f480c238694ca4e4eefaa4a21e32b86e8a787940c0a",
+    "TranslationCover/TargetGeometry.lean": "4e5b2e0ab338b48041bfb48d0649a4957ba647a4918dc07a5650e1603151266f",
+    "TranslationCover/TripleEmbedding.lean": "431e03cc5f019bd4f82819a14a66bccf1de62a50874af70d6f8a018a0e0e4927",
+    "TranslationCover/WidthOne.lean": "42acfda43c028299ae0c19aaaf599f298b9d56ca0519521e1cae5efa7ad24ebd",
+    "TranslationCover/WidthOneCover.lean": "99635f127d5fe1b58bad1abb11f84d92f179fcaccf9d4fae48de96c8c9c44b2b",
+    "TranslationCover/WidthOneEquality.lean": "c4bc9352040e75fb93004b9713c68e2d5b7810b0094f0098bd9bec0d464513dc"
+  },
+  "verification_log_sha256": {
+    "verification/build.log": "dc5f7fab28727059f33ffebc6eea18fae10677b7dba5222f78302926e426ad9d",
+    "verification/axiom_audit.log": "422f3f5b83a75add9cf082a7169ba959bf7061f22526ddd8fef7dc1933f63720"
+  },
+  "toolchain_and_configuration_sha256": {
+    "lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+    "lakefile.toml": "32882cd5a08efee61cab35c8634250671ec76a8eebac9c6c074c81d69bc27917",
+    "lake-manifest.json": "e1aaa49c590f1ca1f5795911655ae9afde001036afc4803c040b645eae53aa98",
+    "scripts/check.sh": "aa6ac30110e82f81476fd48e084d9a05a402d4384a237c57a9476cbb87022ddd"
+  },
+  "readme_sha256": "b83d25aa91e320e11c4c130242a1b740f44c99cc6127463b71d52e78232ab45b",
+  "readme_path": "README.md",
+  "documentation_sha256": {
+    "README.md": "b83d25aa91e320e11c4c130242a1b740f44c99cc6127463b71d52e78232ab45b"
+  },
+  "publication_preparation": {
+    "prepared_at_utc": "2026-12-03T15:36:49.032999+00:00",
+    "purpose": "Source upload to the existing repository; no GitHub Release required.",
+    "proof_sources_configuration_and_verification_logs_unchanged": true,
+    "documentation_changes": "Provided English-only documentation with explicit AI provenance and review status; updated repository README.",
+    "repository": "https://github.com/nishioka97/minimum-area-translation-cover-proof",
+    "repository_readme_base_git_blob_sha": "4ae1497d8c39c1d1c553ab1dfbde8ac82b15dd85",
+    "independent_human_review_performed_as_part_of_development": false,
+    "independent_proof_checker_run_as_part_of_development": false
+  }
+}
