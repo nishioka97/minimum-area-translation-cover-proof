@@ -1,4 +1,4 @@
-> This AI-written manuscript is being released to record the author’s claim of priority for the result. The proof was developed jointly by the author and ChatGPT. The author plans to revise the manuscript and post the revised version on arXiv.
+> This AI-written manuscript is being released to share the result and its proof, together with a formalization in Lean, ahead of submission to arXiv and a journal. The proof was developed jointly by the author and ChatGPT. The author plans to revise the manuscript before submission.
 
 # The minimum area translation cover for planar sets of diameter one
 
@@ -45,11 +45,9 @@ The files and verification logs are made available to facilitate independent ass
 
 ## Manuscript status and AI disclosure
 
-This repository makes the preliminary manuscript publicly available to document the author's claimed priority for the result. The statement at the top of this README reproduces the notice printed above the title in the PDF. The manuscript also includes an AI disclosure near its references.
+This repository makes the preliminary manuscript and its Lean formalization publicly available ahead of submission to arXiv and a journal.
 
-The author developed the proof in collaboration with ChatGPT, which generated this version of the manuscript. The author plans to revise the manuscript before posting a revised version on arXiv.
-
-This preliminary release should not be confused with independent verification or peer review of the proof.
+The proof was developed jointly by the author and ChatGPT, which generated this version of the manuscript. The author plans to revise the manuscript before submission.
 
 ## Versions and publication date
 
